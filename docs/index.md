@@ -1,6 +1,6 @@
 ## HomeMatic / Homematic IP Device Firmware Archive
 
-_last generated: 03.12.2026, 12:50:09 UTC_ ([GitHub](https://github.com/OpenCCU/HMDeviceFirmware))
+_last generated: 03.12.2026, 16:51:19 UTC_ ([GitHub](https://github.com/OpenCCU/HMDeviceFirmware))
 
 <details open><summary>HmIP</summary>
 
@@ -74,6 +74,7 @@ _last generated: 03.12.2026, 12:50:09 UTC_ ([GitHub](https://github.com/OpenCCU/
 | HmIP-ESI | [V1.2.2](changelogs/changelog_HmIP-ESI_update_V1_2_2_231214.md) | 3.73.9 | [HmIP-ESI_update_V1_2_2_231214.tgz](https://raw.githubusercontent.com/OpenCCU/HMDeviceFirmware/master/HmIP/HmIP-ESI_update_V1_2_2_231214.tgz) | `d21d18376f5eab818800e02689fc95fa91e14e982c6719967db81b5c2ce2f9a9` |
 | HmIP-ESI | [V1.4.0](changelogs/changelog_HmIP-ESI_update_V1_4_0_240308.md) | 3.73.9 | [HmIP-ESI_update_V1_4_0_240308.tgz](https://raw.githubusercontent.com/OpenCCU/HMDeviceFirmware/master/HmIP/HmIP-ESI_update_V1_4_0_240308.tgz) | `5064f670c40a14fa8ce9d1c1acc303c3741d8349c14669b2dece5389a1dcfad3` |
 | HmIP-ESI | [V1.6.6](changelogs/changelog_HmIP-ESI_update_V1_6_6_250228.md) | 3.73.9 | [HmIP-ESI_update_V1_6_6_250228.tgz](https://raw.githubusercontent.com/OpenCCU/HMDeviceFirmware/master/HmIP/HmIP-ESI_update_V1_6_6_250228.tgz) | `52d7ba00cb476ecc6464db1cd4e0f2caec74ffea7fc918ccbb18248855939a5e` |
+| HmIP-ESI-I | [V1.0.22](changelogs/changelog_HmIP-ESI-I_update_V1_0_22_261127.md) | 3.89.5 | [HmIP-ESI-I_update_V1_0_22_261127.tgz](https://raw.githubusercontent.com/OpenCCU/HMDeviceFirmware/master/HmIP/HmIP-ESI-I_update_V1_0_22_261127.tgz) | `ad3ac1ed2fa5197223dc93e3339a7e5931e181b968325cbf95779500ed5d3907` |
 | HmIP-FAL230-C10 | [V2.0.4](changelogs/changelog_HmIP_FAL230_C10_update_2_0_4_191104.md) | 3.45.5 / 2.45.6 | [HmIP_FAL230_C10_update_2_0_4_191104.tgz](https://raw.githubusercontent.com/OpenCCU/HMDeviceFirmware/master/HmIP/HmIP_FAL230_C10_update_2_0_4_191104.tgz) | `b960ae74235ccea88ad2d2ab2cb715813145ec669fe407edc87c0d381be36d8f` |
 | HmIP-FAL230-C10 | [V2.2.006](changelogs/changelog_HmIP_FAL230_C10_update_2_2_6_220530.md) | 3.63.9  | [HmIP_FAL230_C10_update_2_2_6_220530.tgz](https://raw.githubusercontent.com/OpenCCU/HMDeviceFirmware/master/HmIP/HmIP_FAL230_C10_update_2_2_6_220530.tgz) | `868c7abdce5a91bf4cc8b2c7c2b81d15935f17a41df5bd54fcad8067df50a235` |
 | HmIP-FAL230-C10 | [V2.4.6](changelogs/changelog_HmIP_FAL230_C10_update_2_4_6_230804.md) | 3.73.4 | [HmIP_FAL230_C10_update_2_4_6_230804.tgz](https://raw.githubusercontent.com/OpenCCU/HMDeviceFirmware/master/HmIP/HmIP_FAL230_C10_update_2_4_6_230804.tgz) | `ac918fd69393f9d196c36b86dd6bb59feb34bd3f0ce96edaf65e90361cf3980b` |
