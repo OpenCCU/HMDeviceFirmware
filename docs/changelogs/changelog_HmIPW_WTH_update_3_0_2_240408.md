@@ -1,6 +1,6 @@
 ## [HmIPW_WTH_update_3_0_2_240408.tgz](https://raw.githubusercontent.com/OpenCCU/HMDeviceFirmware/master/HmIPW/HmIPW_WTH_update_3_0_2_240408.tgz)
-Required CCU firmware version: &#8805; 3.75.6<br/>
-<sub>sha256: 6e53cc357ae1da4168af7db0ae85cba6bd87d4655f003baad9414bb1616e7604</sub>
+Required CCU firmware version: &#8805; 3.81.5<br/>
+<sub>sha256: 109f47ac03fbb440bab0cad43e55dccd38087bc0c445b1ddfdfe44f4ad16bf33</sub>
 
 C H A N G E L O G
 -----------------
