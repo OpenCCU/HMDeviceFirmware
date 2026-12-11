@@ -1,6 +1,6 @@
 ## HomeMatic / Homematic IP Device Firmware Archive
 
-_last generated: 10.12.2026, 07:53:43 UTC_ ([GitHub](https://github.com/OpenCCU/HMDeviceFirmware))
+_last generated: 11.12.2026, 03:46:42 UTC_ ([GitHub](https://github.com/OpenCCU/HMDeviceFirmware))
 
 <details open><summary>HmIP</summary>
 
@@ -313,7 +313,7 @@ _last generated: 10.12.2026, 07:53:43 UTC_ ([GitHub](https://github.com/OpenCCU/
 | HmIP-WHS2 | [V1.4.0](changelogs/changelog_HmIP-WHS2_update_V1_4_0_200128.md) | 3.45.5 / 2.45.6 | [HmIP-WHS2_update_V1_4_0_200128.tgz](https://raw.githubusercontent.com/OpenCCU/HMDeviceFirmware/master/HmIP/HmIP-WHS2_update_V1_4_0_200128.tgz) | `06b5772974a28cc66a6487c2d91dc0a36aa1d5ae42c1c03eaa3a3b26e9057ff1` |
 | HmIP-WHS2 | [V1.4.2](changelogs/changelog_HmIP-WHS2_update_V1_4_2_181212.md) | 3.45.5 / 2.45.6 | [HmIP-WHS2_update_V1_4_2_181212.tgz](https://raw.githubusercontent.com/OpenCCU/HMDeviceFirmware/master/HmIP/HmIP-WHS2_update_V1_4_2_181212.tgz) | `d8ea9f3efcd81592702f4ee5f32b73256882364099d90a58efe37b31cdc977e1` |
 | HmIP-WHS2 | [V2.0.10](changelogs/changelog_HmIP-WHS2_update_V2_0_10_220525.md) | 3.65.3 | [HmIP-WHS2_update_V2_0_10_220525.tgz](https://raw.githubusercontent.com/OpenCCU/HMDeviceFirmware/master/HmIP/HmIP-WHS2_update_V2_0_10_220525.tgz) | `d7537ff1fcc61c094c426ad2752bb9b0c790915d436578885669b06df759d649` |
-| HmIP-WHS2 | [V2.2.0](changelogs/changelog_HmIP-WHS2_update_V2_2_0_240125.md) | 3.65.3 | [HmIP-WHS2_update_V2_2_0_240125.tgz](https://raw.githubusercontent.com/OpenCCU/HMDeviceFirmware/master/HmIP/HmIP-WHS2_update_V2_2_0_240125.tgz) | `14dff3ac3d2b3f9fa6ef3f7420253eef4653299041d57115292aa4bed5991294` |
+| HmIP-WHS2 | [V2.2.0](changelogs/changelog_HmIP-WHS2_update_V2_2_0_240125.md) | 3.65.3 | [HmIP-WHS2_update_V2_2_0_240125.tgz](https://raw.githubusercontent.com/OpenCCU/HMDeviceFirmware/master/HmIP/HmIP-WHS2_update_V2_2_0_240125.tgz) | `5592ff6d4c767af0dc9918090be012a7cbca93c6da9df34cd9b5fb7bf62c9b45` |
 | HmIP-WKP | [V1.0.10](changelogs/changelog_HmIP-WKP_update_V1_0_10_220909.md) | 3.63.1 | [HmIP-WKP_update_V1_0_10_220909.tgz](https://raw.githubusercontent.com/OpenCCU/HMDeviceFirmware/master/HmIP/HmIP-WKP_update_V1_0_10_220909.tgz) | `a50a64c8ea0d8c34f1cb85601bf84d7aa750c11304b55a3a3aa20c1c5f7f527e` |
 | HmIP-WKP | [V1.0.12](changelogs/changelog_HmIP-WKP_update_V1_0_12_230123.md) | 3.63.1 | [HmIP-WKP_update_V1_0_12_230123.tgz](https://raw.githubusercontent.com/OpenCCU/HMDeviceFirmware/master/HmIP/HmIP-WKP_update_V1_0_12_230123.tgz) | `f6db3bd6e2754fd51add2acb18af9e714ec5ea03b304b2969c561a5ed0f6093f` |
 | HmIP-WKP | [V1.0.12](changelogs/changelog_HmIP-WKP_update_V1_0_12_230327.md) | 3.63.1 | [HmIP-WKP_update_V1_0_12_230327.tgz](https://raw.githubusercontent.com/OpenCCU/HMDeviceFirmware/master/HmIP/HmIP-WKP_update_V1_0_12_230327.tgz) | `a7715ab1ea6c2e00b0d43f381fd85f9f3620ca479565a39ab488829806ecfc67` |
